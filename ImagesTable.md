@@ -1,124 +1,163 @@
-<!-- Контейнер для альбома, чтобы карточки выстраивались в строку и переносились -->
-<div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
-
-  <!-- Карточка 1 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1756481319.png" alt="Описание 1" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1756481319.png
-    </div>
-  </div>
-
-  <!-- Карточка 2 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1756540787.png" alt="Описание 2" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1756540787.png
-    </div>
-  </div>
-
-  <!-- Карточка 3 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1756543188.png" alt="Описание 3" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1756543188.png
-    </div>
-  </div>
-
-  <!-- Карточка 4 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1756543308.png" alt="Описание 4" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1756543308.png
-    </div>
-  </div>
-
-  <!-- Карточка 5 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1760810862.png" alt="Описание 5" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1760810862.png
-    </div>
-  </div>
-
-  <!-- Карточка 6 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761030816.png" alt="Описание 6" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761030816.png
-    </div>
-  </div>
-
-  <!-- Карточка 7 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761031162.png" alt="Описание 7" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761031162.png
-    </div>
-  </div>
-
-  <!-- Карточка 8 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761031681.png" alt="Описание 8" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761031681.png
-    </div>
-  </div>
-
-  <!-- Карточка 9 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761032149.png" alt="Описание 9" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761032149.png
-    </div>
-  </div>
-
-  <!-- Карточка 10 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761032211.png" alt="Описание 10" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761032211.png
-    </div>
-  </div>
-
-  <!-- Карточка 11 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761032379.png" alt="Описание 11" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761032379.png
-    </div>
-  </div>
-
-  <!-- Карточка 12 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761032603.png" alt="Описание 12" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761032603.png
-    </div>
-  </div>
-
-  <!-- Карточка 13 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761032686.png" alt="Описание 13" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761032686.png
-    </div>
-  </div>
-
-  <!-- Карточка 14 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761032742.png" alt="Описание 14" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761032742.png
-    </div>
-  </div>
-
-  <!-- Карточка 15 -->
-  <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); width: 250px; text-align: center;">
-    <img src="images/1761032795.png" alt="Описание 15" style="max-width: 100%; max-height: 300px; height: auto; border-radius: 5px 5px 0 0;">
-    <div style="padding: 10px 5px; font-size: 14px; color: #555;">
-      Подпись 1761032795.png
-    </div>
-  </div>
-
+<div style="text-align: center;">
+  <h2>Фотоальбом</h2>
 </div>
+
+<!-- Используем Div'ы внутри таблицы для имитации карточек -->
+<table style="width: 100%; border-collapse: collapse; border: none;">
+  <tbody>
+    <!-- Первый ряд -->
+    <tr>
+      <!-- Ячейка 1 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1756481319.png" target="_blank">
+            <img src="images/1756481319.png" alt="Image 1" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1756481319.png</p>
+        </div>
+      </td>
+      <!-- Ячейка 2 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1756540787.png" target="_blank">
+            <img src="images/1756540787.png" alt="Image 2" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1756540787.png</p>
+        </div>
+      </td>
+       <!-- Ячейка 3 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1756543188.png" target="_blank">
+            <img src="images/1756543188.png" alt="Image 3" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1756543188.png</p>
+        </div>
+      </td>
+    </tr>
+
+    <!-- Второй ряд (и так далее для остальных изображений) -->
+    <tr>
+      <!-- Ячейка 4 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1756543308.png" target="_blank">
+            <img src="images/1756543308.png" alt="Image 4" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1756543308.png</p>
+        </div>
+      </td>
+      <!-- Ячейка 5 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1760810862.png" target="_blank">
+            <img src="images/1760810862.png" alt="Image 5" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1760810862.png</p>
+        </div>
+      </td>
+       <!-- Ячейка 6 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761030816.png" target="_blank">
+            <img src="images/1761030816.png" alt="Image 6" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761030816.png</p>
+        </div>
+      </td>
+    </tr>
+
+    <!-- Третий ряд -->
+    <tr>
+      <!-- Ячейка 7 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761031162.png" target="_blank">
+            <img src="images/1761031162.png" alt="Image 7" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761031162.png</p>
+        </div>
+      </td>
+      <!-- Ячейка 8 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761031681.png" target="_blank">
+            <img src="images/1761031681.png" alt="Image 8" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761031681.png</p>
+        </div>
+      </td>
+       <!-- Ячейка 9 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761032149.png" target="_blank">
+            <img src="images/1761032149.png" alt="Image 9" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761032149.png</p>
+        </div>
+      </td>
+    </tr>
+
+    <!-- Четвертый ряд -->
+    <tr>
+      <!-- Ячейка 10 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761032211.png" target="_blank">
+            <img src="images/1761032211.png" alt="Image 10" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761032211.png</p>
+        </div>
+      </td>
+      <!-- Ячейка 11 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761032379.png" target="_blank">
+            <img src="images/1761032379.png" alt="Image 11" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761032379.png</p>
+        </div>
+      </td>
+       <!-- Ячейка 12 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761032603.png" target="_blank">
+            <img src="images/1761032603.png" alt="Image 12" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761032603.png</p>
+        </div>
+      </td>
+    </tr>
+
+    <!-- Пятый ряд -->
+    <tr>
+      <!-- Ячейка 13 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761032686.png" target="_blank">
+            <img src="images/1761032686.png" alt="Image 13" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761032686.png</p>
+        </div>
+      </td>
+      <!-- Ячейка 14 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761032742.png" target="_blank">
+            <img src="images/1761032742.png" alt="Image 14" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761032742.png</p>
+        </div>
+      </td>
+       <!-- Ячейка 15 -->
+      <td style="padding: 10px; text-align: center; vertical-align: top;">
+        <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
+          <a href="images/1761032795.png" target="_blank">
+            <img src="images/1761032795.png" alt="Image 15" width="300" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+          </a>
+          <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1761032795.png</p>
+        </div>
+      </td>
+    </tr>
+  </tbody>
+</table>
