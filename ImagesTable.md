@@ -1,8 +1,4 @@
-<div style="text-align: center;">
-  <h2>Фотоальбом</h2>
-</div>
 
-<!-- Используем Div'ы внутри таблицы для имитации карточек -->
 <table style="width: 100%; border-collapse: collapse; border: none;">
   <tbody>
     <!-- Первый ряд -->
