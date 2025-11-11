@@ -1,4 +1,4 @@
-<table border="0" cellspacing="15" cellpadding="0" width="100%">
+<table border="1" cellspacing="10" cellpadding="30" width="100%">
   <tbody>
     <tr>
       <td valign="top" align="center">
@@ -10,7 +10,7 @@
               </td>
             </tr>
             <tr>
-              <td align="center" bgcolor="#f0f0f0">
+              <td align="center" bgcolor="#911c1cff">
                 <strong>Подпись 1756481319.png</strong>
               </td>
             </tr>
