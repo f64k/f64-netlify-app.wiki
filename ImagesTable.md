@@ -1,32 +1,30 @@
-<table border="1" cellspacing="10" cellpadding="30" width="100%">
+<table>
   <tbody>
     <tr>
-      <td valign="top" align="center">
-        <table border="3" width="100%">
-          <tbody>
+      <td>
+        <table>
             <tr>
-              <td align="center" bgcolor="#f9f9f9">
+              <td>
                 <img src="images/1756481319.png" alt="Image 1" width="300" style="max-width: 100%; height: auto;">
               </td>
             </tr>
             <tr>
-              <td align="center" bgcolor="#911c1cff">
+              <td>
                 <strong>Подпись 1756481319.png</strong>
               </td>
             </tr>
-          </tbody>
         </table>
       </td>
-      <td valign="top" align="center">
-        <table border="3" width="100%">
+      <td>
+        <table border="3">
           <tbody>
             <tr>
-              <td align="center" bgcolor="#f9f9f9">
-                <img src="images/1756540787.png" alt="Image 2" width="300" style="max-width: 100%; height: auto;">
+              <td>
+                <img src="images/1756540787.png" width="300" />
               </td>
             </tr>
             <tr>
-              <td align="center" bgcolor="#f0f0f0">
+              <td>
                 <strong>Подпись 1756540787.png</strong>
               </td>
             </tr>
