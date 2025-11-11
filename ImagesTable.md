@@ -3,11 +3,11 @@
 <table border="4" cellspacing="10" cellpadding="10" width="100%">
   <tbody>
     <tr>
-      <td bgcolor="#f0f0f0">
+      <td bgcolor="#ca2121ff">
         <strong>Ячейка 1.1</strong><br>
         <em>Gap/spacing 10px, общая рамка 4px</em>
       </td>
-      <td bgcolor="#f0f0f0">
+      <td bgcolor="#1e21c5ff">
         <strong>Ячейка 1.2</strong><br>
         <em>Простая ячейка</em>
       </td>
