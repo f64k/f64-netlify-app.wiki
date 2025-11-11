@@ -1,9 +1,7 @@
 
 <table style="width: 100%; border-collapse: collapse; border: none;">
   <tbody>
-    <!-- Первый ряд -->
     <tr>
-      <!-- Ячейка 1 -->
       <td style="padding: 10px; text-align: center; vertical-align: top;">
         <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
           <a href="images/1756481319.png" target="_blank">
@@ -12,7 +10,7 @@
           <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1756481319.png</p>
         </div>
       </td>
-      <!-- Ячейка 2 -->
+
       <td style="padding: 10px; text-align: center; vertical-align: top;">
         <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
           <a href="images/1756540787.png" target="_blank">
@@ -21,7 +19,7 @@
           <p style="margin-top: 10px; font-size: 14px; color: #555;">Подпись 1756540787.png</p>
         </div>
       </td>
-       <!-- Ячейка 3 -->
+
       <td style="padding: 10px; text-align: center; vertical-align: top;">
         <div style="border: 1px solid #ccc; padding: 10px; background-color: #f9f9f9;">
           <a href="images/1756543188.png" target="_blank">
