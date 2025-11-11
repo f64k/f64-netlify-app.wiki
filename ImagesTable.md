@@ -1,6 +1,6 @@
 
 <h2>Тест 1: Базовая таблица с атрибутами border и cellspacing</h2>
-<table border="4" cellspacing="10" cellpadding="10" width="100%">
+<table border="4" color="blue" cellspacing="10" cellpadding="10" width="100%">
   <tbody>
     <tr>
       <td bgcolor="#ca2121ff">
