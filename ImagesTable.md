@@ -4,7 +4,7 @@
       <table>
         <tr>
           <td>
-            <img src="images/1756481319.png" width="200">
+            <img src="images/1756481319.png" width="250">
           </td>
         </tr>
         <tr>
@@ -18,7 +18,7 @@
       <table>
         <tr>
           <td>
-            <img src="images/1756540787.png" width="200">
+            <img src="images/1756540787.png" width="250">
           </td>
         </tr>
         <tr>
@@ -32,7 +32,7 @@
       <table>
         <tr>
           <td>
-            <img src="images/1756543188.png" width="200">
+            <img src="images/1756543188.png" width="250">
           </td>
         </tr>
         <tr>
