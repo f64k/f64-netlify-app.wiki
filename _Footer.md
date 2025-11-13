@@ -1,2 +1,1 @@
-##### FOOTER
-Перейти на [[Home]] | Связаться через [[Contacts]]
+##### FOOTER | Перейти на [[Home]] | [ImagesTable] | Связаться через [[Contacts]]
