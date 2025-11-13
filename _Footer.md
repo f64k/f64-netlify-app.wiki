@@ -13,6 +13,6 @@
 <td></td>
 <td></td>
 <td></td>
-<td><span style="font-size: 20px; color: blue;">FOOTER</span></td>
+<td><b><i>footer</i></b></td>
 <td></td>
 </tr></table>
